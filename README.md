@@ -3,4 +3,4 @@
 This repository hosts the project page for **MotionRep**, served via GitHub Pages.
 
 Once Pages is enabled for this repository, the page will be live at:
-`https://github.com/XYZ1206/MotionRep`
+`https://motionrep.github.io/`
