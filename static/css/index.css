@@ -414,7 +414,8 @@ main {
 }
 
 /* teaser 图:比 hero-video 宽(AR 2.23),按原宽高比铺满卡片,不裁切 */
-.hero-media img {
+.hero-media img,
+.hero-media video {
   width: 100%;
   height: auto;
   border-radius: 22px;
